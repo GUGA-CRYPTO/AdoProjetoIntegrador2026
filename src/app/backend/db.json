@@ -1,0 +1,21 @@
+{
+  "alunos": [
+    {
+      "id": "v917mxo0qrE", 
+      "ra": "Tads Man",
+      "nome": "Frod",
+      "cep": "061",
+      "nota01": 8,
+      "nota02": 6
+    },
+    {
+      "ra": "kdakpskpa",
+      "nome": "gusatvo",
+      "cep": "051562",
+      "nota01": 2,
+      "nota02": 3,
+      "id": "BR4D-mHb534"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

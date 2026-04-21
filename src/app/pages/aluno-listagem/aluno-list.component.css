@@ -1,0 +1,97 @@
+:host {
+  display: block;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+button:active {
+  transform: scale(0.98);
+  box-shadow: none;
+}
+
+/* Estilo padrão (usado para o botão Adicionar Aluno) */
+button {
+  background-color: #009879;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+button:hover {
+  background-color: #007f66;
+}
+
+/* Estilos da Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead tr {
+  background-color: #2c3e50;
+  color: #ffffff;
+  text-align: left;
+}
+
+th, td {
+  padding: 16px 20px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eef0f3;
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:nth-of-type(even) {
+  background-color: #f8fcfb;
+}
+
+tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* Botões de Ação na Tabela (Editar e Excluir) */
+td button {
+  padding: 8px 16px;
+  font-size: 12px;
+  margin-right: 10px;
+  margin-bottom: 0;
+}
+
+/* Considerando que Editar é o primeiro botão e Excluir é o segundo na tabela */
+td button:nth-child(1) {
+  background-color: #3498db;
+}
+
+td button:nth-child(1):hover {
+  background-color: #2980b9;
+}
+
+td button:nth-child(2) {
+  background-color: #e74c3c;
+}
+
+td button:nth-child(2):hover {
+  background-color: #c0392b;
+}

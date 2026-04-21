@@ -1,0 +1,61 @@
+<form>
+    <h2>{{ titulo }}</h2>
+
+    <input type="hidden" name="input-id" [(ngModel)]="aluno.id" />
+  
+    <label for="input-ra">RA</label><br />
+    <input
+      class="input-simples"
+      id="input-ra"
+      name="input-ra"
+      placeholder="Digite o RA do aluno"
+      type="text"
+      [(ngModel)]="aluno.ra"
+    />
+  
+    <label for="input-nome">Nome</label><br />
+    <input
+      class="input-simples"
+      id="input-nome"
+      name="input-nome"
+      placeholder="Digite o primeiro nome"
+      type="text"
+      [(ngModel)]="aluno.nome"
+    />
+  
+    <label for="input-cep">CEP</label><br />
+    <input
+      class="input-simples"
+      id="input-cep"
+      name="input-cep"
+      placeholder="Digite o seu cep"
+      type="text"
+      [(ngModel)]="aluno.cep"
+    />
+  
+<!--mudar o css  input nota -->
+
+    <label for="input-nota01">Digite a nota 1</label><br /> 
+    <input
+      class="input-simples"
+      id="input-nota01"
+      name="input-nota01"
+      type="number"
+      [(ngModel)]="aluno.nota01"
+    />
+
+    <label for="input-nota02">Digite a nota 2</label><br /> 
+    <input
+      class="input-simples"
+      id="input-nota02"
+      name="input-nota02"
+      type="number"
+      [(ngModel)]="aluno.nota02"
+    />
+  
+    <button class="input-submeter" (click)="submeter()">{{ textoBotaoSubmit }}</button> 
+
+
+    <button class="input-submeter" (click)="cancelar()">Cancelar</button>
+  </form>
+  
